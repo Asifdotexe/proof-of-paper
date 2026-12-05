@@ -1,2 +1,2 @@
 # proof-of-paper
-Taking ML papers from PDF to working code from scratch. mostly to verify the claims, uncover the quiet assumptions in the methodology, and document why my numbers are slightly off from table 1.
+Coding up ML papers from scratch to see if the math works, what details they left out, and if the numbers actually hold up when you run them yourself.
